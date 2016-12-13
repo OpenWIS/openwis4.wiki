@@ -38,14 +38,15 @@ Metadata can be present in the tables of a relational databases, which are commo
 
 
 
-![my geonetwork catalogue - my organization](https://cloud.githubusercontent.com/assets/20535822/19185288/a0c3eaee-8c89-11e6-809f-4dc2a0cf2999.png)
+
+![my geonetwork catalogue - my organization](./img/Core-GeoNetwork-v-3_2-new-fetures/1.png)
 
 [Unstable java.lang.Exception: Failed to request Solr at URL http://localhost:8984/solr/catalog_srv/select?rows=1&q=id:%22http:%2F%2Fdata.fao.org%2Fmaps%2Fwfs%23GEONETWORK%5C:basins_296%22&wt=json.]
 
 
 ##2. REST API (beta)
 The documentation is available 
-![restapi](https://cloud.githubusercontent.com/assets/20535822/19191737/5b4f8568-8cac-11e6-92f1-d2c3edf45ac6.png)
+![restapi](./img/Core-GeoNetwork-v-3_2-new-fetures/2.png)
 
 
 [RESt api ](http://localhost:8080/geonetwork/doc/api)
@@ -55,11 +56,11 @@ The documentation is available
 
 ##3. User feedback form
 
-![geonetwork catalogue - userfeedback](https://cloud.githubusercontent.com/assets/20535822/19185287/a0b18002-8c89-11e6-888c-ca0afc062dec.png)
+![geonetwork catalogue - userfeedback](./img/Core-GeoNetwork-v-3_2-new-fetures/3.png)
 
-![userfeedbackbtn](https://cloud.githubusercontent.com/assets/20535822/19185296/a0e5ece8-8c89-11e6-9f82-9e5a36f76db1.png)
+![userfeedbackbtn](./img/Core-GeoNetwork-v-3_2-new-fetures/4.png)
 
-![userfeedback](https://cloud.githubusercontent.com/assets/20535822/19185366/f967e646-8c89-11e6-83ef-d66aa9d4ef21.png)
+![userfeedback](./img/Core-GeoNetwork-v-3_2-new-fetures/5.png)
 
 
 ##4. Editor / Associated resources can be updated without the advanced view
@@ -73,17 +74,17 @@ Protocol changes
 Thumbnails
 Delete an uploaded image
 
-![edit_record](https://cloud.githubusercontent.com/assets/20535822/19185286/a097f93e-8c89-11e6-857b-5308c638d7f9.png)
+![edit_record](./img/Core-GeoNetwork-v-3_2-new-fetures/6.png)
 
 
 ##5. Editor / Filter contact directory with facets
 
-![pointofcontactfacet](https://cloud.githubusercontent.com/assets/20535822/19265827/9b2ee0b0-8faf-11e6-871f-4204dc32d927.png)
+![pointofcontactfacet](./img/Core-GeoNetwork-v-3_2-new-fetures/7.png)
 
 
 ##6. Editor / XML view provides code editing with syntax highlighting
 
-![highligtedxmlcode](https://cloud.githubusercontent.com/assets/20535822/19185290/a0c76156-8c89-11e6-8c6e-b8676e40cce4.png)
+![highligtedxmlcode](./img/Core-GeoNetwork-v-3_2-new-fetures/8.png)
 
 
 
@@ -93,9 +94,9 @@ Delete an uploaded image
 ##8. Metadata import improved (import by URL, import multiple files at once, better error reports)
 
 
-![online resource link](https://cloud.githubusercontent.com/assets/20535822/19184843/a7fe67be-8c87-11e6-9f46-f3c715fc5111.png)
+![online resource link](./img/Core-GeoNetwork-v-3_2-new-fetures/9.png)
 
-![upload file from url](https://cloud.githubusercontent.com/assets/20535822/19185294/a0def366-8c89-11e6-9870-46d92ece6b65.png)
+![upload file from url](./img/Core-GeoNetwork-v-3_2-new-fetures/10.png)
 
 ##9. GeoServer updated to version 2.9.0
 
