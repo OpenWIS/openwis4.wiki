@@ -1,6 +1,3 @@
-# OpenWIS 4 Overlay on Core GeoNetwork
-
-
 ## Scope
 This document describes the architecture behind OpenWIS4 application and explains the process used in adding custom content to Core GeoNetwork (CGN).
 
