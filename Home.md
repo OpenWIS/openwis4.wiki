@@ -20,5 +20,9 @@ An overview of the development approach in which GeoNetwork is used as an extern
 - [Connecting the front-end to the back-end](Connecting-OpenWIS-v4-UI-to-OpenWIS-services)  
 A architectural diagram of how the front-end of the application communicates with the back-end services and REST endpoints.
 
+- [Fork-based to Overlay-based - in diagrams](Fork-based To Overlay-based)  
+A graphical depiction of how we moved from fork-based maintenance and development
+to using overlays.
+
 ### Examples
 - _TBD_
