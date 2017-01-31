@@ -13,6 +13,7 @@ A presentation of the UI features OpenWIS adds to GeoNetwork.
 The list of new features added and removed to GeoNetwork v3.2.
 
 - [SSO Using OpenAM SAML2](OpenAM-SSO)
+
 Documentation regarding SSO using OpenAM SAML2.
 
 ## Development resources
