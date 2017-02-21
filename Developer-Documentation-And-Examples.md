@@ -117,6 +117,7 @@ Our new "my_example_module" will be inserted somewhere in that pyramid and (plea
 * Anything Angular-related will execute when Angular bootstraps, after the document is ready.
 
 Now, at this point, if our code was "native" to CGN, we would be good to go. But what we want to do is actually modify existing CGN components, so we have to select between:
+
 1. Stopping the original component from loading, and loading our own instead: This is extremely difficult to achieve. Most of the HTML content loads by using ng-includes and the components therein are not available to "grab" until it is too late and they are already active in the DOM.
 2. Allowing the original page to fully load, and replacing/removing the component: This is feasible and with the help of some utility Javascript functions quite easy to do.
 3. If simply dealing with replacing an Angular controller, create a new one that extends the original and overrides certain functionality: This is very easy to do using the Angular hack.
