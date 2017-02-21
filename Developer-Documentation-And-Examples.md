@@ -68,8 +68,6 @@ The target content will reside inside an angular module. Find that module's name
 > Instead, they are instructions for CGN's (and OW4's) custom Wro4j that inform the tool of the Javascript files it must load.  
 > After Wro4j processing they will be removed from the file, so you won't find them in the web-page.
 
-At this point you should have a pretty clear understanding of what changes you wish to perform, and where exactly to perform them.
-
 
 ### Step 3: The Provider
 As explained in Developing-OpenWIS-v4-functionality, CGN (and OW4, as a result) uses a very complex approach to auto-load resources through Wro4j.
