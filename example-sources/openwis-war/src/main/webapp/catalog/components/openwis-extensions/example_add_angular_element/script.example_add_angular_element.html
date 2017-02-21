@@ -1,0 +1,19 @@
+
+<script type="text/javascript">
+
+	JsUtil.addFunctionToExecuteOnIncludeLoadSuccess('admin/report/report-updated-metadata.html',function(){
+		var element = $('[data-ng-disabled="!gnMetadataUpdatedReport.$valid && !gnMetadataUpdatedReport.dirty"]');
+		var elementScope = element.scope();
+		var parent = element.parent();
+		var clone = element.clone();
+		clone.attr('onclick','alert("Hi, I am a new button")');
+		clone.html('New Button')
+		
+		parent.append(JsUtil.Angular.Compile(clone.prop('outerHTML'))(elementScope));
+	});
+	
+	// This is to make chrome add this code to its debug sources  (doesn't handle dynamic content that well)
+	//@ sourceURL=example_add_angular_element.js
+	
+	angular.module('gn_report_controller').requires.push('injector.example_add_angular_element');
+</script>

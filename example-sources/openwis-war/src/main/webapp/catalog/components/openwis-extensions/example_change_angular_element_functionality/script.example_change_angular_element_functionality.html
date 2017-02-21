@@ -1,0 +1,19 @@
+
+<script type="text/javascript">
+
+	JsUtil.addFunctionToExecuteOnIncludeLoadSuccess('admin/metadata/metadata-identifier-templates.html',function(){
+		var element = $('[data-ng-click="saveMetadataIdentifierTemplate()"]');
+		var elementScope = element.scope();
+		var parent = element.parent();
+		var clone = element.clone();
+		clone.attr('data-ng-click','deleteMetadataIdentifierTemplate(mdIdentifierTemplateSelected.id)');
+		element.remove();
+
+		parent.append(JsUtil.Angular.Compile(clone.prop('outerHTML'))(elementScope));
+	});
+	
+	// This is to make chrome add this code to its debug sources  (doesn't handle dynamic content that well)
+	//@ sourceURL=example_change_angular_element_functionality.js
+	
+	angular.module('gn_adminmetadata_controller').requires.push('injector.example_change_angular_element_functionality');
+</script>

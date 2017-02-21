@@ -1,0 +1,44 @@
+
+
+<script type="text/javascript">
+
+	JsUtil.addFunctionToExecuteOnIncludeLoadSuccess('views/default/templates/home.html',function(){
+		var element = $('[data-gn-active-tb-item="admin.console"]');		
+		var ul = element.parent().parent();
+		var ulScope = ul.scope();
+
+		var clone = element.clone().attr('data-gn-active-tb-item','javascript:');
+		clone.find('span').html('Call DateService Button').attr('id','call-date-service').attr('title','Call DateService');
+		var li = $('<li>').css('background','#E8CC92').attr('data-ng-show','authenticated');
+		li.append(clone);
+		
+		ul.append(JsUtil.Angular.Compile(li.prop('outerHTML'))(ulScope));
+
+		$('#call-date-service').click(function(){
+			var contextRoot = '/geonetwork/';
+			var index1 = window.location.href.indexOf(contextRoot);
+			var serviceUrl = window.location.href.substring(0, index1 + contextRoot.length) + 'srv/api/date';
+
+			$.ajax({
+				url: serviceUrl,
+				type: 'GET',
+				dataType: 'json',
+				success: function(data) { alert("Data received from date service:\n" + data.date); },
+				error: function(jqXHR, textStatus, errorThrown) { alert("An error occurred while calling the date service:\n" + errorThrown); },
+				beforeSend: setHeaders
+			});
+
+			function setHeaders(xhr) {
+				xhr.setRequestHeader('Accept', 'application/json, text/plain, */*');
+			}
+
+			
+		});
+		
+	});
+	
+	// This is to make chrome add this code to its debug sources  (doesn't handle dynamic content that well)
+	//@ sourceURL=example_end_to_end.js
+	
+	angular.module('gn_cat_controller').requires.push('injector.example_end_to_end');
+</script>

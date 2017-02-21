@@ -1,0 +1,17 @@
+
+
+<script type="text/javascript">
+
+	JsUtil.addFunctionToExecuteOnIncludeLoadSuccess('views/default/templates/home.html',function(){
+		var element = $('[id="navbar"]');		
+		var elementScope = element.scope();
+		var ngInclude = $('<div>').attr("data-ng-include","'../../catalog/components/openwis-extensions/example_add_html_block/calendar.html'");
+		
+		element.prepend(JsUtil.Angular.Compile(ngInclude.prop('outerHTML'))(elementScope));
+	});
+	
+	// This is to make chrome add this code to its debug sources  (doesn't handle dynamic content that well)
+	//@ sourceURL=example_add_html_block.js
+	
+	angular.module('gn_cat_controller').requires.push('injector.example_add_html_block');
+</script>
