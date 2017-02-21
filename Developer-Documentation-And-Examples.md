@@ -15,6 +15,7 @@ In this fashion, it is possible to write code external to CGN itself and only ha
 
 ## How-To: Web
 A more elaborate description of the internals of CGN and OW4 can be found here: Developing-OpenWIS-v4-functionality. This section will only provide a set of instructions which - if followed - will assist greatly with web content.
+
 The usual situation we find ourselves in when we want to modify web content is the following:
 * One of the few root pages has loaded a root Angular module.
 * Somewhere inside the DOM there exists a child Angular module we wish to modify, and its HTML content was most probably loaded using an ng-include (or an ng-route, but not likely).
@@ -22,7 +23,10 @@ The usual situation we find ourselves in when we want to modify web content is t
 
 
 ### Step 1: Find The Target Content
-Inspect the page in the browser and try to find a unique element (or element attribute) around the area of interest. Then, search the sources for that unique string.
+Inspect the page in the browser and try to find a unique element (or element attribute) around the area of interest.
+Finding a unique element ID in CGN is not easy so you might have to settle for an Angular attribute or a combination of elements. What must be achieved in the end is to find an angular element whose scope we can borrow and "lives close by" to where we want to add our code. 
+
+Once that unique element is identified, search for it in the application sources.
 Usually the content resides in HTML files, but there are a few cases where HTML is generated purely by Javascript.
 This instruction may appear trivial but know that CGN has a very large number of included "tiles" and it features very deep nesting of these includes, making it tricky to correctly identify the target.
 
