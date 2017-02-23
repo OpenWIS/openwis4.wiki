@@ -226,8 +226,7 @@ Nevertheless, when using spring-security-saml everything worked smoothly. It app
 
 
 ## Examples
-The code for the following examples is available in the wiki under the **example-sources** directory. In there you will find the full sources of
-a modified version of the application that includes all the examples mentioned here.
+The code for the following examples is available in the wiki under the [example-sources](example-sources) directory. In there you will find the full sources of a modified version of the application that includes all the examples mentioned here.
 
 > #### Hint
 >
