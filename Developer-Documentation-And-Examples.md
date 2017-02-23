@@ -14,7 +14,7 @@ In this fashion, it is possible to write code external to CGN itself and only ha
 
 
 ## How-To: Web
-A more elaborate description of the internals of CGN and OW4 can be found here: Developing-OpenWIS-v4-functionality. This section will only provide a set of instructions which - if followed - will assist greatly with web content.
+A more elaborate description of the internals of CGN and OW4 can be found here: [Developing OpenWIS v4 functionality](Developing-OpenWIS-v4-functionality.md). This section will only provide a set of instructions which - if followed - will assist greatly with web content.
 
 The usual situation we find ourselves in when we want to modify web content is the following:
 * One of the few root pages has loaded a root Angular module.
