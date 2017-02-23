@@ -208,6 +208,7 @@ This is necessary when we want to declare/use Angular components because without
 
 ### Summary
 To sum-up, our approach was the following:
+
 1. Identify the target element **(id="target-element")** and its associated file **(path1/path2/target-template.html)**.
 2. Find the target Angular module **(gn_dashboard_controller)** and its associated file **(DashboardController.js)**.
 3. Write the Provider **(provider.my_example_module.js)** that will allow us to load our code with the target Angular module.
