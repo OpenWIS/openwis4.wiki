@@ -14,7 +14,7 @@ In this fashion, it is possible to write code external to CGN itself and only ha
 
 
 ## How-To: Web
-A more elaborate description of the internals of CGN and OW4 can be found here: [Developing OpenWIS v4 functionality](Developing-OpenWIS-v4-functionality.md). This section will only provide a set of instructions which - if followed - will assist greatly with web content.
+A more elaborate description of the internals of CGN and OW4 can be found here: [Developing OpenWIS v4 functionality](Developing-OpenWIS-v4-functionality). This section will only provide a set of instructions which - if followed - will assist greatly with web content.
 
 The usual situation we find ourselves in when we want to modify web content is the following:
 * One of the few root pages has loaded a root Angular module.
@@ -74,7 +74,7 @@ The target content will reside inside an angular module. Find that module's name
 
 
 ### Step 3: The Provider
-As explained in Developing-OpenWIS-v4-functionality, CGN (and OW4, as a result) uses a very complex approach to auto-load resources through Wro4j.
+As explained in [Developing OpenWIS v4 functionality](Developing OpenWIS v4 functionality), CGN (and OW4, as a result) uses a very complex approach to auto-load resources through Wro4j.
 In short, it searches for the "Closure" statements mentioned above and builds a dependency tree, whose files it later includes in its resources.
 The extended OW4 Wro4j module allows us to use multile **goog.provide** statements, and in this way load new files not included in CGN.
 
