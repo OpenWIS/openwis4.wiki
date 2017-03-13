@@ -74,7 +74,7 @@ Create the database (if it doesn't exist):
 
 Add postGIS extension:
 
-	psql -d geonetwork -c "CREATE EXTENSION postgis;"
+	psql -d GeoNetwork -c "CREATE EXTENSION postgis;"
 
 
 Change `core-geonetwork/web/src/main/webapp/WEB-INF/config-node/srv.xml`:
