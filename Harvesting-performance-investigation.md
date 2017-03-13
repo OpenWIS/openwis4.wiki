@@ -67,10 +67,13 @@ As expected, harvesting performance significantly increased.
 ## Embedded Jetty / PostGIS db / Live HTTP harvesting
 Since the disk-based shapefile was causing a considerable delay during indexing, we decided to setup the system with a PostGIS database. Here are the steps to replicate this setup:
 
-Create the database:
+Create the database (if it doesn't exist):
 
 	psql -c "CREATE USER admin WITH PASSWORD 'gnos';"
-	psql -c "CREATE DATABASE geonetwork WITH OWNER = admin ENCODING 'UTF8';"
+	psql -c "CREATE DATABASE GeoNetwork WITH OWNER = admin ENCODING 'UTF8';"
+
+Add postGIS extension:
+
 	psql -d geonetwork -c "CREATE EXTENSION postgis;"
 
 
