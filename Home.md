@@ -1,6 +1,6 @@
 # Welcome to the OpenWIS v4 wiki
 
-- [Harvesting approaches](Harvesting Approaches)  
+- [Harvesting approaches](Harvesting-Approaches)  
 Instructions on how you can harvest data from OAI-PMH data sources, including online/online as well as online/offline data fetching and indexing.
 
 - [Harvesting performance analysis](Harvesting-performance-investigation)  
