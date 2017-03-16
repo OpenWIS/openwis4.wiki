@@ -7,19 +7,21 @@ GeoNetwork version 3.2.0 released
  Chapter | node
 -------- | ---
  [New features](#new-fetures) |
-||[1. WFS feature indexing](#1-wfs-feature-indexing-see-wfs-getfeature-harvesting)
-||[2. A new REST API](#2-a-new-rest-api-beta-is-available)
-|| [3. User feedback form](#3-user-feedback-form)
-||[4. Editor / Associated resources](#4-editor--associated-resources-can-be-updated-without-the-advanced-view)
-||[5.Editor / Filter contact directory ](#5-editor--filter-contact-directory-with-facets)
-|| [6. Editor / XML](#6-editor--xml-view-provides-code-editing-with-syntax-highlighting-and-more-)
-||[7. Directories](#7-directories-can-be-populated-from-catalog-content)
-|| [8. Metadata import](#8-metadata-import-improved-import-by-url-import-multiple-files-at-once-better-error-reports)
-|| [9. GeoServer version 2.9.0](#9-geoserver-updated-to-version-290)
-|| [10. Added schema.org tags](#10-added-schemaorg-tags-for-better-indexing-by-search-engine)
-|| [11. Angular upgrade ](#11-angular-upgrade-version)
+| |[1. WFS feature indexing](#1-wfs-feature-indexing-see-wfs-getfeature-harvesting)
+| |[2. A new REST API](#2-a-new-rest-api-beta-is-available)
+| | [3. User feedback form](#3-user-feedback-form)
+| |[4. Editor / Associated resources](#4-editor--associated-resources-can-be-updated-without-the-advanced-view)
+| |[5.Editor / Filter contact directory ](#5-editor--filter-contact-directory-with-facets)
+| | [6. Editor / XML](#6-editor--xml-view-provides-code-editing-with-syntax-highlighting-and-more-)
+| |[7. Directories](#7-directories-can-be-populated-from-catalog-content)
+| | [8. Metadata import](#8-metadata-import-improved-import-by-url-import-multiple-files-at-once-better-error-reports)
+| | [9. GeoServer version 2.9.0](#9-geoserver-updated-to-version-290)
+| | [10. Added schema.org tags](#10-added-schemaorg-tags-for-better-indexing-by-search-engine)
+| | [11. Angular upgrade ](#11-angular-upgrade-version)
 [Removed features](#removed-features)|| 
 ___
+
+
 
 
 > This release requires the use of Java 8
@@ -27,7 +29,7 @@ ___
 ___
 #New features
 
-##1. WFS indexing feature (see WFS [GetFeature Harvesting](http://geonetwork-opensource.org/manuals/trunk/eng/users/user-guide/harvesting/harvesting-wfs-features.html#getfeature-harvester))
+## 1. WFS indexing feature (see WFS [GetFeature Harvesting](http://geonetwork-opensource.org/manuals/trunk/eng/users/user-guide/harvesting/harvesting-wfs-features.html#getfeature-harvester))
 
 Index the data to improve search and data visualization.
 All datasets described in metadata records and accessible through a download services (ie WFS) can be analyzed to improve search and data visualisation.
@@ -44,7 +46,7 @@ Metadata can be present in the tables of a relational databases, which are commo
 [Unstable java.lang.Exception: Failed to request Solr at URL http://localhost:8984/solr/catalog_srv/select?rows=1&q=id:%22http:%2F%2Fdata.fao.org%2Fmaps%2Fwfs%23GEONETWORK%5C:basins_296%22&wt=json.]
 
 
-##2. REST API (beta)
+## 2. REST API (beta)
 The documentation is available 
 ![restapi](./img/Core-GeoNetwork-v-3_2-new-fetures/2.png)
 
@@ -54,7 +56,7 @@ The documentation is available
 
 
 
-##3. User feedback form
+## 3. User feedback form
 
 ![geonetwork catalogue - userfeedback](./img/Core-GeoNetwork-v-3_2-new-fetures/3.png)
 
@@ -63,7 +65,7 @@ The documentation is available
 ![userfeedback](./img/Core-GeoNetwork-v-3_2-new-fetures/5.png)
 
 
-##4. Editor / Associated resources can be updated without the advanced view
+## 4. Editor / Associated resources can be updated without the advanced view
 
 
 Better handle actions made in the main form with the associated resources.
@@ -77,28 +79,28 @@ Delete an uploaded image
 ![edit_record](./img/Core-GeoNetwork-v-3_2-new-fetures/6.png)
 
 
-##5. Editor / Filter contact directory with facets
+## 5. Editor / Filter contact directory with facets
 
 ![pointofcontactfacet](./img/Core-GeoNetwork-v-3_2-new-fetures/7.png)
 
 
-##6. Editor / XML view provides code editing with syntax highlighting
+## 6. Editor / XML view provides code editing with syntax highlighting
 
 ![highligtedxmlcode](./img/Core-GeoNetwork-v-3_2-new-fetures/8.png)
 
 
 
-##7. Directories can be populated from catalog content
+## 7. Directories can be populated from catalog content
 
 
-##8. Metadata import improved (import by URL, import multiple files at once, better error reports)
+## 8. Metadata import improved (import by URL, import multiple files at once, better error reports)
 
 
 ![online resource link](./img/Core-GeoNetwork-v-3_2-new-fetures/9.png)
 
 ![upload file from url](./img/Core-GeoNetwork-v-3_2-new-fetures/10.png)
 
-##9. GeoServer updated to version 2.9.0
+## 9. GeoServer updated to version 2.9.0
 
   Release Notes - GeoServer - [Version 2.9.0](http://geoserver.org/release/2.9.0/)
 <h3>        Bug fixes :
@@ -129,13 +131,13 @@ Delete an uploaded image
 </ul>
 
 
-##10. Added schema.org tags for better indexing by search engine
+## 10. Added schema.org tags for better indexing by search engine
 
 
-##11. Angular upgrade version
+## 11. Angular upgrade version
 Angular version upgrated from 1.3.4 to 1.5.2 <br/>See more [here](https://docs.angularjs.org/guide/migration)
 
-#Removed features:
+# Removed features:
 - ExtJS user interface removed
 - Z39.50 server removed (SRU support still available)
 - and more, see 
