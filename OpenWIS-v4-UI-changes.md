@@ -14,7 +14,7 @@
 || [Tools](#tools)
 
 
-#User views
+# User views
 
 ## Home
 
@@ -55,14 +55,14 @@ Summary
 
 
  
-##Admin console
+## Admin console
 
 ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/14.png)
 
  ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/15.png)
 
 
-##Metadata and templates
+## Metadata and templates
   ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/16.png)
 
 
@@ -115,7 +115,7 @@ View- edit -suspend/resume –delete Subscription:
  ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/31.png)
 
 
-##Harvesting
+## Harvesting
 
  ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/32.png)
 
@@ -123,7 +123,7 @@ OpenWIS v4 (Additional supports Z2950)
  
  ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/33.png)
 
-##Statistics and status
+## Statistics and status
   ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/34.png)
 
 
@@ -141,7 +141,7 @@ Browse Cache (OpenWIS v4 new feature)
   ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/38.png)
 
 
-##Standards
+## Standards
  ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/39.png) 
 
 
@@ -150,7 +150,7 @@ OpenWIS v4 (different UI and Add or update standards new feature)
   ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/41.png) 
 
 
-##Users and groups
+## Users and groups
  
    ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/42.png) 
 
@@ -177,7 +177,7 @@ My requests (OpenWIS v4 new Feature)
   ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/47.png) 
 
 
-###Settings
+### Settings
   
   
    ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/48.png) 
@@ -191,7 +191,7 @@ Metadata identifier templates
  
   ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/51.png) 
 
-###Tools
+### Tools
  
    ![](./img/Core-GeoNetwork-OpenWIS-v4-User-interface-differences/52.png) 
 
